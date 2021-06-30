@@ -11,6 +11,7 @@ Here is our callback function that is suppose to handler command: `/setname` in 
 ```cs
 [InComingMessage]
 [RegexFilter("^/setname")]
+[ChatTypeFilter(FlamingoChatType.Private)]
 public static async Task<bool> MyAttributedCallback(ICondiment<Message> cdmt)
 {
     await cdmt.ReplyText("OK what is your name?");
@@ -30,32 +31,33 @@ var result = await cdmt.Flamingo.WaitForInComing(handle);
 ```
 object `result` will contain InComing update details .
 
-check `AwaitableStatus` from `handle.Status`. if it's not Succeeded then the `result` is null.
+check `AwaitableStatus` from `handle.Status` or `result.Status`. if it's not Succeeded then the `result.Cdmt` is null.
 
 Your checks would be something like this:
 ```cs
-    if(result == null)
+if(result.Cdmt == null)
+{
+    if(result.Status == AwaitableStatus.TimedOut)
     {
-        if(result.Status == AwaitableStatus.TimedOut)
-        {
-            await cdmt.ReplyText("Request has been timed out!");
-        }
+        await cdmt.ReplyText("Request has been timed out!");
+    }
                 
-        return false;
-    }
+    return false;
+}
 
-    if (result.Cdmt.StringQuery == "/cancel")
-    {
-        handle.Cancell();
-        await cdmt.ReplyText("Canceled");
-    }
+if (result.Cdmt.StringQuery == "/cancel")
+{
+    handle.Cancell();
+    await cdmt.ReplyText("Canceled");
+}
 
-    await cdmt.ReplyText($"OK your name is {result.Cdmt.StringQuery}");
+await cdmt.ReplyText($"OK your name is {result.Cdmt.StringQuery}")
 ```
 And that's all!.
 ```cs
 [InComingMessage]
 [RegexFilter("^/setname")]
+[ChatTypeFilter(FlamingoChatType.Private)]
 public static async Task<bool> MyAttributedCallback(ICondiment<Message> cdmt)
 {
     await cdmt.ReplyText("OK what is your name?");
@@ -63,7 +65,7 @@ public static async Task<bool> MyAttributedCallback(ICondiment<Message> cdmt)
     var handle = new AwaitInComingText(cdmt.SenderId);
     var result = await cdmt.Flamingo.WaitForInComing(handle);
 
-    if(result == null)
+    if(result.Cdmt == null)
     {
         if(result.Status == AwaitableStatus.TimedOut)
         {
