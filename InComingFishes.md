@@ -59,6 +59,10 @@ Now complete you handler by passing callback func and filter to it.
 ```cs
 var myHandler = new SimpleHandler<Message>(Handle, myFilter);
 ```
+Every not-attributed handler should be passed to flamingo:
+```cs
+flamingo.AddInComing(myHandler);
+```
 
 ## What's next?
 [Attributed handlers](AttributedHandlers)
