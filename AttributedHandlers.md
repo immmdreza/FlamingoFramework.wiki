@@ -29,14 +29,8 @@ At the moment there are some filters for messages.
 
 Don't forget you can always build your custom filter using `IFilterAttribute<T>` where T is update type like Message
 
-Here is an example of creating a custom filter
-```cs
-[AttributeUsage(AttributeTargets.Method)]
-public abstract class MyCustomFilter : Attribute, IFilterAttribute<Message>
-{
-    public FilterBase<ICondiment<Message>> Filter => // Put your filter here ( new IsEditedFilter() )
-}
-```
+[Read more about filter attributes](FilterAttributes)
+
 
 An attributed handler should be like this:
 ```cs
