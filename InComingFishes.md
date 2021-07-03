@@ -61,6 +61,8 @@ var myHandler = new SimpleHandler<Message>(Handle, myFilter);
 ```
 
 ## What's next?
+[Receiving updates](ReceivingUpdates)
+
 [Attributed handlers](AttributedHandlers)
 
 [Drived InComingHandlers](DrivedInComingHandlers) for a high amount of handlers environment.
