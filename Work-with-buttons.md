@@ -47,3 +47,8 @@ To use your buttons simply call `.Markup`.
 ```cs
 await cdmt.ReplyText("Here are your buttons", replyMarkup: btns.Markup());
 ```
+
+# Examples
+### Keyboards Flamingo
+Example to work with keyboards 
+- [KeyboardsFlamingo](https://github.com/immmdreza/FlamingoFramework/tree/master/Examples/KeyboardsFlamingo)
