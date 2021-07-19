@@ -1,1 +1,0 @@
-Quickly create a basic flamingo project
