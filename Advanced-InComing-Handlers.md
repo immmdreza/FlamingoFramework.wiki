@@ -166,3 +166,17 @@ public class MyDbContext
 
 
 ```
+
+You can also add adv handlers manually if preferred!
+
+```cs
+// Filters can be added when creating incoming handler class as attributes
+var carrier = flamingo.AddAdvancedInComing<Message, MyAdvHandler>(
+    new CommandFilter("count"));
+
+// Use this if you didn't use [AdvancedHandlerConstructor]
+carrier.Require<FlamingoContext>()
+    .Require<Something>();
+``` 
+
+As you can see, requirements should be added manually too
