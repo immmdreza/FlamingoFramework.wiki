@@ -14,4 +14,14 @@ After installing this, all that you have to do is to pick a folder, open a termi
 
 If you're using Visual Studio 19+ you can find Flamingo Templates under `c#` and `console` categories
 
+If you can't find Flamingo reference in `.csproj` file, install it manually ( _From nuget package manager or terminal_ )
+```xml
+  <ItemGroup>
+    <PackageReference Include="Flamingo" Version="1.3.2" />
+  </ItemGroup>
+```
+
+### To install Flamingo:
+`dotnet add package Flamingo`
+
 Put your bot token in `Program.cs` and run the app then send command `/start` to the bot!
