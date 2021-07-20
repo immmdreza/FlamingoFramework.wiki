@@ -145,7 +145,7 @@ namespace MyBot.InComings.Messages
 }
 ```
 
-`[AdvancedHandlerConstructor]` attribute is required! and all parameters in the constructor that has this attribute will automatically created ( Whit their parameters-less constructor ) If this parameter is also depended on some classed, you should add `[AdvancedHandlerConstructor]` on the target constructor!
+`[AdvancedHandlerConstructor]` attribute is required! and all parameters in the constructor that has this attribute will automatically created ( Whit their parameters-less constructor ) If this parameter is also depended on some classes, you should add `[AdvancedHandlerConstructor]` on the target constructor!
 
 > Here we assume that `MyDbContext` has parameters-less constructor.
 
