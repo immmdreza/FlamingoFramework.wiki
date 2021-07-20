@@ -10,6 +10,8 @@ After installing this, all that you have to do is to pick a folder, open a termi
 
 `dotnet new quick-flamingo`
 
-(_You will be asked if you want to install latest Flamingo version for project, that is required! and you may type `Y` to confirm that_)
+(_You will be asked if you want to install latest Flamingo version for project, that is required! and you may type `Y` to confirm that. but if you did N, then you should install Flamingo later_)
 
-Put your bot token in `Program.cs` and run the app then send command /start to the bot!
+If you're using Visual Studio 19+ you can find Flamingo Templates under `c#` and `console` categories
+
+Put your bot token in `Program.cs` and run the app then send command `/start` to the bot!
