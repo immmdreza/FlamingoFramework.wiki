@@ -167,6 +167,8 @@ public class MyDbContext
 
 ```
 
+## Manual add incoming
+
 You can also add adv handlers manually if preferred!
 
 ```cs
