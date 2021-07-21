@@ -74,6 +74,18 @@ public static async Task<bool> NormalStart(ICondiment<Message> cdmt)
 }
 ```
 
+```cs
+            // - Feel extensions ...
+            // - Query data args has been made using "callbackDataSpliter" at "InitBot"
+            if (cdmt.GetRequireArgs(
+                out string mode, out int level, 1))
+            /*  ^                ^              ^
+                |                |              |
+                |_ First arg of callback data as string
+                                 |_ Second arg of callback data as int
+                                                |_ Start index ( set 1 to skip "data" itself)
+             */
+```
 Since `ICondiment<T>` carries a lot of useful data about updates, you can build a large set of custom extension methods
 
 ```cs
