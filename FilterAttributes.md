@@ -73,4 +73,19 @@ public static async Task<bool> MyAttributedCallback(ICondiment<CallbackQuery> cd
 }
 ```
 
+### Filters combination
+
+You also use a combination of normal filters when creating a filter attribute
+
+```cs
+    public class CustomFilterAttribute : MessageFiltersAttribute
+    {
+        public CustomFilterAttribute(
+            string command,
+            FlamingoChatType chatType)
+            : base(new CommandFilter(command) & new ChatTypeFilter(chatType))
+        { }
+    }
+```
+
 _As you can see Flamingo is written as flexible as possible!_
