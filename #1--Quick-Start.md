@@ -25,3 +25,6 @@ If you can't find Flamingo reference in `.csproj` file, install it manually ( _F
 `dotnet add package Flamingo`
 
 Put your bot token in `Program.cs` and run the app then send command `/start` to the bot!
+
+## What’s Next?
+- Read more about [Advanced incoming handlers](Advanced-InComing-Handlers)
