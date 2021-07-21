@@ -182,3 +182,6 @@ carrier.Require<FlamingoContext>()
 ``` 
 
 As you can see, requirements should be added manually too
+
+## What’s Next?
+Learn about [Filter Attributes and creating custom filters](FilterAttributes)
