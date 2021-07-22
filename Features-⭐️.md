@@ -204,3 +204,6 @@ public class UserDataForm
 There should more that i forgot at the moment :)
 
 Take a look at [FlamingoProduction](https://github.com/immmdreza/FlamingoFramework/tree/master/FlamingoProduction) and [Examples](https://github.com/immmdreza/FlamingoFramework/tree/master/Examples)
+
+## What for now?
+You can start from [here](https://github.com/immmdreza/FlamingoFramework/wiki/%231--Quick-Start)
