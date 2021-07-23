@@ -37,6 +37,27 @@ public static async Task<bool> NormalStart(ICondiment<Message> cdmt)
 }
 ```
 
+### Related docs
+
+- [Setup advanced handlers](Advanced-InComing-Handlers)
+- [Setup normal handlers](InComingFishes)
+
+### Related examples
+
+- Handlers in `{ProjectName}.InComings.{UpdateName}` will be added automatically 
+if you call `flamingo..AutoAddInComings()`:
+
+    1 - [Send some poll](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/InComings/Messages/PollTestHandler.cs)
+
+    2 - [This poll answer handler](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/InComings/PollAnswers/PollAnswersHandler.cs)
+
+- Handlers that are added manually:
+
+    1 - [GetDataFromBaseHandler](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/MyAdvInComings/GetDataFromBaseHandler.cs) added to flamingo ( with dependencies ) [Here](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/Program.cs#L88-L95)
+
+    2 - [A normal handler](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/MyInComings/InComingStartMessage.cs) added [here](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/Program.cs#L46-L48) ( _Not really recommended for large handlers_ )
+
+
 ## 2- Super Customizable
 
 You create your own handler, filters, filter attributes, combine filters, rate limiters even update receivers and so on.
@@ -102,6 +123,11 @@ public static async Task<ICondiment<Message>> Forward(this ICondiment<Message> C
 }
 ```
 
+### Related docs
+
+- [Read about Condiments](Condiments)
+
+
 ## 4- Use any dependencies in handlers
 
 Flamingo will create dependencies in the constructor that carriers `[AdvancedHandlerConstructor]`
@@ -125,6 +151,11 @@ public class GetDataFromBaseHandler: AdvInComingMessage
 }
 ```
 
+### See
+
+- [Add someone to db](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/MyAdvInComings/InsertLocalUserHandler.cs)
+
+
 ## 5- Await-able incoming handlers
 
 You can wait for an specified incoming update in an update handler
@@ -137,6 +168,13 @@ if(dl.Succeeded)
     ...
 }
 ```
+
+### Examples about await ables
+
+- [Wait for a poll answer in handler you send it](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/InComings/Messages/PollTestHandler.cs#L14-L28)
+
+- [Wait for user respond](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/Program.cs#L125-L152)
+
 
 ## Rate limiters
 
@@ -198,6 +236,11 @@ public class UserDataForm
     public string FullName => $"{FirstName} {LastName} ({Code}) ({Gender})";
 }
 ```
+
+### Full example
+
+- [Full example code for **form filler**](https://github.com/immmdreza/FlamingoFramework/blob/master/FlamingoProduction/InComings/Messages/MyAdvMessageInComing.cs)
+
 
 ## There should be more
 
