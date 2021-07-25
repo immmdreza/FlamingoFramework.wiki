@@ -1,0 +1,1 @@
+Helper class to parsing texts in HTML
