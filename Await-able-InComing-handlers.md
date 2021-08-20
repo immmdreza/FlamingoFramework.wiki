@@ -86,3 +86,6 @@ public static async Task<bool> MyAttributedCallback(ICondiment<Message> cdmt)
     return true;
 }
 ```
+
+## What’s Next?
+Take a look at [FillForm helper](https://github.com/immmdreza/FlamingoFramework/wiki/Fill-Form-Helper) that is implemented using await-able handlers.
