@@ -1,0 +1,1 @@
+Flamingo Framework written in pure c#, install from [Nuget](https://www.nuget.org/packages/Flamingo)
