@@ -31,4 +31,8 @@ see [Filter Attributes For Messages](https://github.com/immmdreza/FlamingoFramew
 You can create custom await-able handlers just like [AwaitInComingText](https://github.com/immmdreza/FlamingoFramework/blob/Flamingo-Adult/Flamingo/Fishes/Awaitables/AwaitInComingText.cs)
 
 ### Extension methods for condiments
-…
+User friendly methods are a lovely part of this project! methods like `ReplyText()` `EditText()` and more …
+
+these are extension methods for `ICondiment<T>`
+
+see examples at [here](https://github.com/immmdreza/FlamingoFramework/tree/Flamingo-Adult/Flamingo/Condiments/Extensions)
