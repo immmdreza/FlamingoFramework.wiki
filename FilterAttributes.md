@@ -10,7 +10,7 @@ using Flamingo.Attributes.Filters.InlineQueries // for inline queries
 // And other updates
 ```
 
-## Can't find what i need
+## Can't find what you need
 If you don't see the filter you want, then you should make it your self!
 It's super easy since we have abstract classes for each update type to help you make your own filter
 
